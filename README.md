@@ -55,11 +55,11 @@ Pages et fonctionnalités
 Pages disponibles
 Page	Fichier	Description
 Accueil	`public/index.html`	Hero immersif, événements en vedette, galerie, newsletter, compteurs animés
-Explorer	`public/explorer.html`	Moteur de recherche et filtres (ville, catégorie, prix, date)
-Détails	`public/details.html`	Fiche événement complète avec galerie, programme, avis, FAQ
-Réservation	`public/reservation.html`	Parcours multi-étapes : catégorie de billet, coordonnées, paiement démo, confirmation
-Profil	`public/profil.html`	Tableau de bord utilisateur : réservations, favoris, historique
-Contact	`public/contact.html`	Formulaire de contact validé avec carte stylisée
+Explorer	`public/pages/explorer.html`	Moteur de recherche et filtres (ville, catégorie, prix, date)
+Détails	`public/pages/details.html`	Fiche événement complète avec galerie, programme, avis, FAQ
+Réservation	`public/pages/reservation.html`	Parcours multi-étapes : catégorie de billet, coordonnées, paiement démo, confirmation
+Profil	`public/pages/profil.html`	Tableau de bord utilisateur : réservations, favoris, historique
+Contact	`public/pages/contact.html`	Formulaire de contact validé avec carte stylisée
 Fonctionnalités implémentées
 Navigation responsive avec menu mobile et barre de navigation adaptative au scroll
 Thème sombre/clair persistant via `localStorage`
@@ -129,7 +129,7 @@ public/
 ```
 ---
 Données
-Les événements sont définis dans `public/site/assets/app.js` via le tableau `window.AFROVIBE_EVENTS`.
+Les événements sont définis dans `public/assets/app.js` via le tableau `window.AFROVIBE_EVENTS`.
 Chaque événement contient :
 `id` : identifiant unique
 `title` : titre de l'événement
