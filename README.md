@@ -1,5 +1,7 @@
 AFROVIBE — Plateforme de réservation d'événements africains
+
 > Une expérience premium, mobile-first, pour découvrir et réserver les meilleurs événements africains : concerts, festivals, conférences, fashion week, sport et formations.
+
 ---
 Sommaire
 Présentation
@@ -11,6 +13,27 @@ Design system
 Données
 Accessibilité & SEO
 Crédits
+---
+Structure :
+└── public/                 
+    ├── index.html      
+    ├── assets/
+    ├    ├──app.js         
+    ├    ├── style.css           
+    ├── css/styles.css 
+    ├── images/.....    
+    ├── js/api.js              
+    └── pages/                  
+        ├── reservation.html
+        ├── register.html
+        ├── profile.html
+        ├── my-tickets.html
+        ├── login.html
+        ├── explorer.html
+        ├── details.html
+        ├── dashboard-organizer.html
+        ├── dashboard-admin.htm
+        └── contact.html
 ---
 Présentation
 AFROVIBE est une plateforme de réservation d'événements africains conçue avec une approche mobile-first et une expérience
@@ -34,7 +57,7 @@ Page	Fichier	Description
 Accueil	`public/index.html`	Hero immersif, événements en vedette, galerie, newsletter, compteurs animés
 Explorer	`public/explorer.html`	Moteur de recherche et filtres (ville, catégorie, prix, date)
 Détails	`public/details.html`	Fiche événement complète avec galerie, programme, avis, FAQ
-Réservation	`public/reservation.html`	Parcours multi-étapes : catégorie de billet, coordonnées, paiement, confirmation
+Réservation	`public/reservation.html`	Parcours multi-étapes : catégorie de billet, coordonnées, paiement démo, confirmation
 Profil	`public/profil.html`	Tableau de bord utilisateur : réservations, favoris, historique
 Contact	`public/contact.html`	Formulaire de contact validé avec carte stylisée
 Fonctionnalités implémentées
@@ -47,6 +70,14 @@ Notifications toast pour le feedback utilisateur
 Animations au scroll (counters, reveals, parallax, ripple sur les boutons)
 FAQ accordéon et tabs interactifs
 Modales accessibles (ouverture/fermeture via clavier et clic externe)
+Authentification : inscription, connexion, déconnexion, mot de passe oublié, modification du profil
+Trois rôles : Administrateur, Organisateur, Participant
+Gestion complète des événements : CRUD, publication/dépublication, approbation admin
+Billets : numéro unique + QR Code généré à la volée + téléchargement
+Dashboards : Organisateur (revenus, ventes) et Admin (statistiques globales)
+Export CSV de la liste des participants par événement
+Sécurité : mots de passe hashés (bcrypt), JWT, autorisation par rôles, validation des entrées
+Design responsive Mobile-First — Palette : Mocha Mousse, Bleu Éthéré, Gris Clair de Lune — Typographies : Montserrat + Roboto
 ---
 Architecture du projet
 ```
